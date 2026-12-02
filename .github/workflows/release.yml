@@ -187,13 +187,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download Windows binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: binary-windows-amd64
           path: dist/windows
 
       - name: Download Linux binary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: binary-linux-amd64
           path: dist/linux
@@ -285,7 +285,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download release packages
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: release-packages
           path: packages
