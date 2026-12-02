@@ -100,7 +100,7 @@ jobs:
         run: wails3 build
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: meiliscope-windows-amd64
           path: bin/meiliscope.exe
@@ -147,7 +147,7 @@ jobs:
         run: wails3 build
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: meiliscope-linux-amd64
           path: bin/meiliscope
