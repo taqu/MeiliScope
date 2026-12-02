@@ -122,7 +122,7 @@ jobs:
         run: wails3 build
 
       - name: Upload Windows binary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: binary-windows-amd64
           path: bin/meiliscope.exe
@@ -170,7 +170,7 @@ jobs:
         run: test -x bin/meiliscope
 
       - name: Upload Linux binary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: binary-linux-amd64
           path: bin/meiliscope
@@ -263,7 +263,7 @@ jobs:
           cat SHA256SUMS.txt
 
       - name: Upload release packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: release-packages
           path: |
